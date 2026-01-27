@@ -1173,7 +1173,7 @@ app.post('/spreaker/backfill', async (c) => {
         // Make internal request to upload endpoint
         const uploadUrl = new URL(`/spreaker/upload/${episode.id}`, c.req.url);
         const uploadResponse = await app.fetch(
-          new Request(uploadUrl, { method: 'POST' }),
+          new Request(uploadUrl.toString(), { method: 'POST' }),
           c.env
         );
 
