@@ -14,7 +14,7 @@ export async function GET(request: NextRequest) {
   try {
     // Get query params
     const { searchParams } = new URL(request.url);
-    const limit = searchParams.get('limit') || '50';
+    const limit = searchParams.get('limit') || '100';
     const offset = searchParams.get('offset') || '0';
     const status = searchParams.get('status');
 
