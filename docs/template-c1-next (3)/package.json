@@ -16,7 +16,7 @@
     "@mozilla/readability": "^0.6.0",
     "@thesysai/genui-sdk": "^0.6.40",
     "@types/axios": "^0.9.36",
-    "axios": "^1.9.0",
+    "axios": "^1.13.5",
     "clsx": "^2.1.1",
     "google-images": "^2.1.0",
     "jsdom": "^26.1.0",
