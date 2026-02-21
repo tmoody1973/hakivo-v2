@@ -20,8 +20,8 @@
   "dependencies": {
     "@ai-sdk/anthropic": "^2.0.53",
     "@anthropic-ai/sdk": "^0.27",
-    "@aws-sdk/client-s3": "^3.600",
-    "@aws-sdk/s3-request-presigner": "^3.600",
+    "@aws-sdk/client-s3": "^3.995",
+    "@aws-sdk/s3-request-presigner": "^3.995",
     "@cerebras/cerebras_cloud_sdk": "^1.59.0",
     "@elevenlabs/elevenlabs-js": "^2.24.1",
     "@google/genai": "^1.30.0",
